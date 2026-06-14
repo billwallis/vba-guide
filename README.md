@@ -1,5 +1,13 @@
-VBA Guide
+<span align="center">
+
+[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/billwallis/vba-guide/main.svg)](https://results.pre-commit.ci/latest/github/billwallis/vba-guide/main)
+[![GitHub last commit](https://img.shields.io/github/last-commit/billwallis/vba-guide)](https://shields.io/badges/git-hub-last-commit)
+
+</span>
+
 ---
+
+# VBA Guide
 
 Reference guide for Visual Basic for Applications (VBA). The latest version of the file can be found in the [compiled](compiled) directory:
 
